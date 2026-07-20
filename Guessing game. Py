@@ -1,0 +1,15 @@
+import random
+
+number = random.randint(1, 100)
+print("1 to 100 madhya oka number guess cheyandi!")
+
+while True:
+    guess = int(input("Mee guess: "))
+    
+    if guess == number:
+        print("Correct! Congrats 🎉")
+        break
+    elif guess < number:
+        print("Too low! Malli try cheyandi")
+    else:
+        print("Too high! Malli try cheyandi")
